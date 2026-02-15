@@ -1,5 +1,5 @@
 # ⚡ Customer-Support-Chatbot  
-Agentic AI PoC using LangGraph, LangChain, RAG & Vector Database
+Agentic AI PoC using LangGraph, LangChain, RAG & Tool use
 
 An end-to-end **agentic customer support chatbot** designed for an electricity company.
 
@@ -88,7 +88,6 @@ This solution combines:
 - **LangGraph** → Complex multi-step interaction flows  
 - **LangChain** → Tool orchestration & integration  
 - **RAG (Retrieval Augmented Generation)** → Context-aware responses  
-- **Vector Database** → Semantic retrieval  
 - **Structured Database** → Billing & plan data  
 
 ---
