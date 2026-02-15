@@ -1,0 +1,7 @@
+langchain-core==1.2.13
+langchain-google-genai==4.2.0
+langgraph==1.0.8
+matplotlib==3.10.8
+google-generativeai==1.63.0
+colorama
+python-dotenv
